@@ -113,9 +113,7 @@ export default function ProjectHome({
         <div className="flex flex-col items-center">
           <h1 className="text-title-1 font-bold mb-2">LASTRO</h1>
           <h2 className="text-body-1 mb-12 opacity-50 whitespace-pre-line">
-            {
-              "O motor de busca inteligente da\n Música Portuguesa a Gostar Dela Própria."
-            }
+            Lastro. Onde a memória conversa.
           </h2>
 
           <div className="flex gap-4 flex-wrap justify-center text-body-1">

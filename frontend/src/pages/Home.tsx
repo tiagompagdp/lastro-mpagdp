@@ -47,7 +47,7 @@ const Home: React.FC = () => {
     <div className={PAGE_SHELL}>
       <PageHeader
         label="Lastro"
-        title="O motor de busca inteligente da Música Portuguesa a Gostar Dela Própria."
+        title="Onde a memória conversa."
         facts={[
           ["Vídeos no arquivo", counts ? String(counts.project_count) : "—"],
           ["Vozes", String(counts?.author_count ?? 4617)],
