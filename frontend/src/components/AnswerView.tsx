@@ -97,10 +97,7 @@ const AnswerView: React.FC<AnswerViewProps> = ({ answer }) => {
           text.slice(mark.end).match(/^[,.;:!?"”)]+/)?.[0] ?? "";
 
         nodes.push(
-          <span
-            key={i}
-            className={punctuation ? "whitespace-nowrap" : undefined}
-          >
+          <span key={i}>
             {mark.type === "search" ? (
               <button
                 type="button"
@@ -119,7 +116,7 @@ const AnswerView: React.FC<AnswerViewProps> = ({ answer }) => {
                 {word}
               </Link>
             )}
-            {punctuation}
+            {punctuation && `\u2060${punctuation}`}
           </span>,
         );
 
